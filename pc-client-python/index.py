@@ -4,6 +4,8 @@ import paho.mqtt.client as mqtt
 import json
 from datetime import datetime
 
+import utils.transport
+import utils.session
 SERIAL_PORT = 'COM10'
 
 BAUD_RATE = 9600
